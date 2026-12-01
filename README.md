@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yazeed 👋 | أهلاً، أنا يزيد
 
-<!--
-**YD511/YD511** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer building websites and web apps with HTML, CSS, JavaScript and TypeScript.
 
-Here are some ideas to get you started:
+مطور ويب أبني مواقع وتطبيقات ويب.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects | مشاريعي
+
+| Project | Description |
+|---|---|
+| [ticketing-system](https://github.com/YD511/ticketing-system) | Lab asset & ticketing management system with QR codes (TypeScript, Node.js) |
+| [Ny-Web](https://yd511.github.io/Ny-Web/) | My personal portfolio website |
+| [MyCard](https://yd511.github.io/MyCard/) | My personal digital card |
+| [login](https://yd511.github.io/login/) | Login & registration pages UI |
+
+## Tech | التقنيات
+
+HTML · CSS · JavaScript · TypeScript · Node.js · PHP
+
+## Contact | تواصل
+
+🌐 [yd511.github.io/Ny-Web](https://yd511.github.io/Ny-Web/)
